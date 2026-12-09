@@ -20,17 +20,16 @@ import {
   createCustomer,
   createCustomerTrackingLink,
   createDeliveryOrder,
-  createDriver,
   createDriverLink,
   getDispatchRun,
   getProofBlob,
   listCustomers,
   listDeliveryOrders,
   listDispatchRuns,
-  listDrivers,
   planDispatchRun,
   planFleetDispatch,
 } from '../services/dispatchApi';
+import { createDriver, listDrivers } from '../services/fleetApi';
 import type { Customer, DeliveryOrder, DispatchRun, Driver } from '../types/api';
 
 const FIELD = 'fp-input min-h-10';

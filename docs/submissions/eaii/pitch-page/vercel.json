@@ -1,6 +1,18 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/deck/deck.pdf",
+      "destination": "/deck.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/deck/deck.pptx",
+      "destination": "/deck.pptx",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
@@ -29,28 +41,6 @@
         {
           "key": "Content-Disposition",
           "value": "inline; filename=\"FreightPilot-EAII-Pitch-Deck.pdf\""
-        }
-      ]
-    },
-    {
-      "source": "/deck/deck.pdf",
-      "headers": [
-        {
-          "key": "Content-Disposition",
-          "value": "inline; filename=\"FreightPilot-EAII-Pitch-Deck.pdf\""
-        }
-      ]
-    },
-    {
-      "source": "/deck/deck.pptx",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
-        },
-        {
-          "key": "Content-Disposition",
-          "value": "attachment; filename=\"FreightPilot-EAII-Pitch-Deck.pptx\""
         }
       ]
     },

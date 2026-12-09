@@ -10,19 +10,21 @@ import { PageHeader } from '../components/ui/PageHeader';
 import { Panel } from '../components/ui/Panel';
 import { useAuth } from '../context/AuthContext';
 import {
-  createProviderKey,
   getCurrentSubscription,
   getCurrentUsage,
-  getProviderPreference,
   listPlans,
-  listProviderKeys,
-  revokeProviderKey,
   selectTier,
-  setProviderPreference,
-  testProviderKey,
   updateContactPhone,
 } from '../services/billingApi';
 import { getAuditTimeline } from '../services/logisticsApi';
+import {
+  createProviderKey,
+  getProviderPreference,
+  listProviderKeys,
+  revokeProviderKey,
+  setProviderPreference,
+  testProviderKey,
+} from '../services/providersApi';
 import type { AuditEvent, CurrentSubscription, ProviderKey, SubscriptionPlan, SubscriptionTier, UsageSummary } from '../types/api';
 import { usageMetricLabel, usageProgressPercent } from './accountUsageUtils';
 

@@ -28,7 +28,7 @@ export function manifestKey(token: string): string {
   return `${MANIFEST_PREFIX}${tokenHash(token)}`;
 }
 
-export function queueKey(token: string): string {
+function queueKey(token: string): string {
   return `${QUEUE_PREFIX}${tokenHash(token)}`;
 }
 

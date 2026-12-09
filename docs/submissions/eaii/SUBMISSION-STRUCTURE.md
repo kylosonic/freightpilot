@@ -33,8 +33,8 @@ the deck inline as PDF plus a downloadable editable PPTX. If the form insists on
 link, either of these is also verified signed-out:
 
 ```
-https://freightpilot-eaii.vercel.app/deck/deck.pdf
-https://freightpilot-eaii.vercel.app/deck/deck.pptx
+https://freightpilot-eaii.vercel.app/deck.pdf
+https://freightpilot-eaii.vercel.app/deck.pptx
 ```
 
 ### Field: Pitch Video link
@@ -77,8 +77,8 @@ If the form has a file upload instead, download `weekly-availability.pdf` from t
 | **Submission page** | `/` | Hub page. Sections: 01 Pitch Deck · 02 Pitch Video · 03 Product Tour · 04 Weekly Availability · 05 Product status ("what is built, and what is not") |
 | **Pitch deck (hosted)** | `/deck/` | **← deck link for the form.** All 7 slides, 10 required sections mapped |
 | **Pitch video (hosted)** | `/watch/` | **← video link for the form.** Player, poster, 11 chapters |
-| **Pitch deck (PDF)** | `/deck/deck.pdf` | The 7-slide deck. Print-ready, exactly 7 pages |
-| **Pitch deck (PPTX)** | `/deck/deck.pptx` | Same deck, native editable PowerPoint — for a reviewer who wants to reuse slides |
+| **Pitch deck (PDF)** | `/deck.pdf` | The 7-slide deck. Print-ready, exactly 7 pages |
+| **Pitch deck (PPTX)** | `/deck.pptx` | Same deck, native editable PowerPoint — for a reviewer who wants to reuse slides |
 | **Pitch video (MP4)** | `/watch/pitch-video.mp4` | The 4 m 34 s file itself. `video/mp4`, range-enabled |
 | **Product tour** | `/product/` | 8 screenshots of the running console on a real workspace |
 | **Availability (PDF)** | `/weekly-availability.pdf` | The 5-day commitment, working grid, and time-allocation plan |
@@ -138,19 +138,19 @@ Everything else you can state as fact, because it is verifiable:
 
 | File | Edit it to change… |
 |---|---|
-| `docs/eaii/pitch-deck.html` | the deck. Print to PDF in Chrome to regenerate; then rebuild the PPTX with `python scripts/build_pitch_deck_pptx.py` |
-| `docs/eaii/pitch-video-script.md` | the video script and timings |
-| `docs/eaii/weekly-availability.md` | the availability statement |
-| `docs/eaii/pitch-page/index.html` | the submission hub page |
-| `docs/eaii/pitch-page/deck/index.html` | the hosted deck page that the **deck link** points at |
-| `docs/eaii/pitch-page/watch/index.html` | the hosted video page that the **video link** points at |
-| `docs/eaii/pitch-page/vercel.json` | headers (content types, range support, noindex) |
-| `docs/eaii/submission-checklist.md` | the detailed Drive/YouTube walkthrough with screenshots-level steps |
+| `docs/submissions/eaii/pitch-deck.html` | the deck. Print to PDF in Chrome to regenerate; then rebuild the PPTX with `python scripts/build_pitch_deck_pptx.py` |
+| `docs/submissions/eaii/pitch-video-script.md` | the video script and timings |
+| `docs/submissions/eaii/weekly-availability.md` | the availability statement |
+| `docs/submissions/eaii/pitch-page/index.html` | the submission hub page |
+| `docs/submissions/eaii/pitch-page/deck/index.html` | the hosted deck page that the **deck link** points at |
+| `docs/submissions/eaii/pitch-page/watch/index.html` | the hosted video page that the **video link** points at |
+| `docs/submissions/eaii/pitch-page/vercel.json` | headers (content types, range support, noindex) |
+| `docs/submissions/eaii/submission-checklist.md` | the detailed Drive/YouTube walkthrough with screenshots-level steps |
 
 After editing any page, redeploy:
 
 ```powershell
-npx vercel deploy --yes --prod --cwd docs/eaii/pitch-page
+npx vercel deploy --yes --prod --cwd docs/submissions/eaii/pitch-page
 ```
 
 ---

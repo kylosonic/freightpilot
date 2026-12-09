@@ -22,7 +22,7 @@ def test_activation_payload_single_source(
     from uuid import UUID
 
     from app.models.organization import Organization
-    from app.services.activation import activation_banner_payload
+    from app.services.activation.state import activation_state_read
 
     org_id, token = signup_workspace()
 
@@ -44,18 +44,17 @@ def test_activation_payload_single_source(
     assert set(state['free_cap'].keys()) == {'locked', 'utilization_pct', 'message'}
     assert set(state['pitch'].keys()) == {'banner', 'dismissible', 'fired'}
 
-    # banner.py single-source helper exposes the same state shape
-    # (the console renders from GET /activation; the helper is the
-    # NB-30.1 single-source contract used by both pages).
+    # The same service read used by GET /activation remains the single source
+    # for the banner, milestones, free-cap state, pitch state, and toast flag.
     org = db_session.get(Organization, UUID(org_id))
-    banner = activation_banner_payload(db_session, org, datetime.now(UTC))
-    assert banner['visible'] == state['banner']['visible']
-    assert banner['n_of_5'] == state['banner']['n_of_5']
-    assert banner['cta'] == state['banner']['cta']
-    assert banner['demo_mode'] == state['banner']['demo_mode']
-    assert banner['free_cap'] == state['free_cap']
-    assert banner['pitch'] == state['pitch']
-    assert banner['toast_fired'] == state['toast_fired']
+    service_state = activation_state_read(db_session, org, datetime.now(UTC))
+    assert service_state.banner['visible'] == state['banner']['visible']
+    assert service_state.banner['n_of_5'] == state['banner']['n_of_5']
+    assert service_state.banner['cta'] == state['banner']['cta']
+    assert service_state.banner['demo_mode'] == state['banner']['demo_mode']
+    assert service_state.free_cap == state['free_cap']
+    assert service_state.pitch == state['pitch']
+    assert service_state.toast_fired == state['toast_fired']
 
 
 def test_state_change_reflects_without_reload(client, signup_workspace, seed_csv_path, upload_csv):

@@ -29,7 +29,7 @@ You do not need both. Pick one and put it in the form.
 
 1. Download **`FreightPilot-EAII-Pitch-Deck.pdf`** from
    `https://freightpilot-eaii.vercel.app/deck.pdf`
-   (or open it from `docs/eaii/FreightPilot-EAII-Pitch-Deck.pdf` in the repository).
+   (or open it from `docs/submissions/eaii/FreightPilot-EAII-Pitch-Deck.pdf` in the repository).
 2. Go to <https://drive.google.com> and sign in with the account you want associated with the
    submission.
 3. Create a folder, e.g. `EAII Submission — FreightPilot`.

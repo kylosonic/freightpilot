@@ -211,7 +211,7 @@ Unlisted, Vimeo, or similar). The file above is the exact file to upload.
 4. Test the link in a **private window signed out of all accounts**.
 5. Paste that link into the form's Pitch Video field.
 
-Full steps: `docs/eaii/submission-checklist.md` Part B, then `docs/eaii/SUBMISSION-STRUCTURE.md`.
+Full steps: `docs/submissions/eaii/submission-checklist.md` Part B, then `docs/submissions/eaii/SUBMISSION-STRUCTURE.md`.
 
 ## 5. Files
 

@@ -19,7 +19,7 @@ export type AuditEvent = {
   payload: Record<string, unknown> | unknown[] | null;
 };
 
-export type ExceptionFeedItem = {
+type ExceptionFeedItem = {
   source_type: string;
   source_id: string;
   severity: string;
@@ -32,7 +32,7 @@ export type ExceptionFeedItem = {
   metadata: Record<string, unknown> | null;
 };
 
-export type ExceptionFeedSummary = {
+type ExceptionFeedSummary = {
   open_alerts: number;
   delayed_shipments: number;
   pending_replenishment_plans: number;

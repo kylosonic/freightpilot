@@ -27,7 +27,7 @@ Sources reviewed:
 ## What Changed in FreightPilot
 
 ### Product website
-Implemented in [apps/product-web/src/App.tsx](apps/product-web/src/App.tsx) and [apps/product-web/src/index.css](apps/product-web/src/index.css):
+Implemented in [apps/product-web/src/app/page.tsx](../apps/product-web/src/app/page.tsx) and [apps/product-web/src/app/globals.css](../apps/product-web/src/app/globals.css):
 
 1. Added a dedicated competitive evidence section with named benchmark signals.
 2. Shifted hero narrative from feature-first to proof-led operating model language.
@@ -38,7 +38,7 @@ Implemented in [apps/product-web/src/App.tsx](apps/product-web/src/App.tsx) and 
 7. Preserved live signup behavior while tightening onboarding copy around launch readiness.
 
 ### Desktop onboarding
-Implemented in [apps/desktop/src/onboarding.html](apps/desktop/src/onboarding.html), [apps/desktop/src/onboarding.css](apps/desktop/src/onboarding.css), and [apps/desktop/src/main.cjs](apps/desktop/src/main.cjs):
+Implemented in [apps/desktop/src/onboarding.html](../apps/desktop/src/onboarding.html), [apps/desktop/src/onboarding.css](../apps/desktop/src/onboarding.css), and [apps/desktop/src/main.cjs](../apps/desktop/src/main.cjs):
 
 1. Upgraded onboarding into a launch cockpit with readiness scoring.
 2. Added explicit role sign-off checkpoints (dispatch, data, security ownership).

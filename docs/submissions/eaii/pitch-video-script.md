@@ -240,7 +240,7 @@ The result is a 4:10 screen-led pitch that still satisfies "record a 3–5-minut
 1. Export at 1080p, H.264 MP4, and keep it under 500 MB.
 2. Check the first 5 seconds and the last 5 seconds play correctly (most common upload failure).
 3. Upload to **YouTube (Unlisted)** or **Google Drive**, then follow
-   `docs/eaii/submission-checklist.md` to confirm the link is set to "Anyone with the link can view".
+   `docs/submissions/eaii/submission-checklist.md` to confirm the link is set to "Anyone with the link can view".
 4. Test the link in a private/incognito window while signed out of every account. If you can watch
    it without signing in, so can the reviewers.
 5. Paste the tested URL into the submission form.

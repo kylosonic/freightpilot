@@ -5,14 +5,14 @@ export type DecisionEvidence = {
   value: string | number | null;
 };
 
-export type DecisionRisk = {
+type DecisionRisk = {
   kind: string;
   severity: string;
   message: string;
   evidence: DecisionEvidence[];
 };
 
-export type DecisionAction = {
+type DecisionAction = {
   priority: number;
   action: string;
   reason: string;
@@ -20,7 +20,7 @@ export type DecisionAction = {
   evidence: DecisionEvidence[];
 };
 
-export type CashRiskRow = {
+type CashRiskRow = {
   driver_id: string | null;
   driver_name: string;
   outstanding_count: number;
@@ -31,7 +31,7 @@ export type CashRiskRow = {
   factors: string[];
 };
 
-export type ExceptionTriageRow = {
+type ExceptionTriageRow = {
   alert_id: string;
   title: string;
   severity: string;

@@ -1,8 +1,8 @@
-export type ReceiptStatus = 'pending' | 'verified' | 'rejected' | 'escalated';
+type ReceiptStatus = 'pending' | 'verified' | 'rejected' | 'escalated';
 export type Verdict = 'verify' | 'reject_wrong_bank' | 'reject_duplicate' | 'reject_illegible' | 'escalate';
 export type TrustedPayerAction = 'added' | 'verified_once';
 export type LargeSurplusDecision = 'credit_forward' | 'credit_backward' | 'partial_ignore';
-export type ReversalStatus = 'undo' | 'reversed';
+type ReversalStatus = 'undo' | 'reversed';
 
 export type Receipt = {
   id: string;
@@ -56,7 +56,7 @@ export type ReceiptAuditEvent = {
   available_actions: string[];
 };
 
-export type ExtractedField = {
+type ExtractedField = {
   [key: string]: string | null;
 };
 
@@ -95,7 +95,7 @@ export type ReceiptQueueItem = {
   created_at: string;
 };
 
-export type WalletCredit = {
+type WalletCredit = {
   amount_etb: string;
   status: string;
   applied_to_invoice_number: string | null;

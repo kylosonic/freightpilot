@@ -3,7 +3,6 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { api } from './api';
 import {
   createDriver,
-  createShipment,
   deactivateDriver,
   declareCash,
   getCashLedger,
@@ -12,8 +11,8 @@ import {
   listDrivers,
   settleCash,
   updateDriver,
-  updateShipmentStatus,
-} from './logisticsApi';
+} from './fleetApi';
+import { createShipment, updateShipmentStatus } from './logisticsApi';
 
 /**
  * Contract pin for the console side of the driver roster and cash-on-delivery

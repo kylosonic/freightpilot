@@ -1,8 +1,8 @@
 // Phase 4 activation surfaces (blueprint §2.4 / §9)
 
-export type ActivationCategoryStatus = 'real' | 'sample' | 'empty';
+type ActivationCategoryStatus = 'real' | 'sample' | 'empty';
 
-export type CategoryMilestone = {
+type CategoryMilestone = {
   category: string;
   label: string;
   status: ActivationCategoryStatus;
@@ -11,7 +11,7 @@ export type CategoryMilestone = {
   completed: boolean;
 };
 
-export type ActivationBanner = {
+type ActivationBanner = {
   visible: boolean;
   n_of_5: number;
   pct_complete: number;
@@ -19,13 +19,13 @@ export type ActivationBanner = {
   demo_mode: boolean;
 };
 
-export type FreeCapState = {
+type FreeCapState = {
   locked: boolean;
   utilization_pct: number | null;
   message: string | null;
 };
 
-export type PitchState = {
+type PitchState = {
   banner: 'p100' | 'p80' | 'p60' | null;
   dismissible: boolean;
   fired: string[];

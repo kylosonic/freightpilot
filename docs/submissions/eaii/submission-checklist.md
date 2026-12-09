@@ -31,9 +31,9 @@ only worth doing if you want a `youtu.be` link in the form.
 
 | File | Use |
 |---|---|
-| `docs/eaii/pitch-deck.html` | Source. 7 slides, 16:9 (13.333in × 7.5in). Open in Chrome and use **Print → Save as PDF** to regenerate the PDF if you edit it. |
-| `docs/eaii/FreightPilot-EAII-Pitch-Deck.pdf` | **Upload this to Drive.** Print-ready, exactly 7 pages. |
-| `docs/eaii/FreightPilot-EAII-Pitch-Deck.pptx` | **Optional backup.** 7 native, editable PowerPoint slides if a reviewer asks for an editable copy. |
+| `docs/submissions/eaii/pitch-deck.html` | Source. 7 slides, 16:9 (13.333in × 7.5in). Open in Chrome and use **Print → Save as PDF** to regenerate the PDF if you edit it. |
+| `docs/submissions/eaii/FreightPilot-EAII-Pitch-Deck.pdf` | **Upload this to Drive.** Print-ready, exactly 7 pages. |
+| `docs/submissions/eaii/FreightPilot-EAII-Pitch-Deck.pptx` | **Optional backup.** 7 native, editable PowerPoint slides if a reviewer asks for an editable copy. |
 
 ### A2. Cover all 10 required sections
 
@@ -75,7 +75,7 @@ Tested signed-out:  [x] yes   Date tested: 2026-09-20 (anonymous fetch, no cooki
 ```
 
 > **Fallback, only if the form rejects a folder-style URL:** a file-extension variant is also live
-> and verified — `https://freightpilot-eaii.vercel.app/deck/deck.pdf`.
+> and verified — `https://freightpilot-eaii.vercel.app/deck.pdf`.
 >
 > **Optional, if you prefer Drive anyway:** steps A4–A6 below still work. Upload
 > `FreightPilot-EAII-Pitch-Deck.pdf` to Drive, set **Anyone with the link → Viewer**, and paste that
@@ -108,7 +108,7 @@ Runtime: 4 m 34 s   Tested signed-out:  [x] yes   Date tested: 2026-09-20
 ```
 
 Source of truth for the recording: `brag-output-2026-09-20-221936/brag.mp4`, with
-`docs/eaii/pitch-video-production-record.md` holding the full production evidence (scene plan,
+`docs/submissions/eaii/pitch-video-production-record.md` holding the full production evidence (scene plan,
 narration script, timing map, and the `hyperframes check` result: 0 errors, 38/38 WCAG AA contrast).
 
 ### B2. Optional — also publish to YouTube (Unlisted)
@@ -151,7 +151,7 @@ Paste the YouTube URL into the form instead, and keep the `/watch/` link as the 
 
 ## Part C — Weekly Availability
 
-`docs/eaii/weekly-availability.md` contains the availability declaration. It states a commitment of
+`docs/submissions/eaii/weekly-availability.md` contains the availability declaration. It states a commitment of
 **five days per week (Monday–Friday)** against a required minimum of three.
 
 Two ways to submit it:
