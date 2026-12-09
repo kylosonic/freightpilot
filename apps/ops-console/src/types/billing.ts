@@ -26,7 +26,7 @@ export type CurrentSubscription = {
   updated_at: string | null;
 };
 
-export type UsageMetric = 'delivery_tasks';
+type UsageMetric = 'delivery_tasks';
 
 export type UsageSummary = {
   metric: UsageMetric;

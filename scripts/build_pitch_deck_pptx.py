@@ -12,7 +12,13 @@ from pptx.dml.color import RGBColor
 from pptx.enum.text import PP_ALIGN
 from pptx.util import Emu, Inches, Pt
 
-OUT = Path(__file__).resolve().parent.parent / 'docs' / 'eaii' / 'FreightPilot-EAII-Pitch-Deck.pptx'
+OUT = (
+    Path(__file__).resolve().parent.parent
+    / 'docs'
+    / 'submissions'
+    / 'eaii'
+    / 'FreightPilot-EAII-Pitch-Deck.pptx'
+)
 
 INK = RGBColor(0x0B, 0x12, 0x20)
 TEXT = RGBColor(0xE8, 0xEE, 0xF9)

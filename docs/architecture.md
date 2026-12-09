@@ -11,9 +11,10 @@ This guide maps the repository structure, application entry points, modular boun
 | `apps/product-web` | Next.js App Router static marketing site, docs, status probe, and company launch flow |
 | `apps/desktop` | Electron desktop wrapper for the hosted operations console and onboarding wizard |
 | `infra/cloudflare/freightpilot-api` | Cloudflare Python Worker + Durable Object router (`src/entry.py`, `src/worker_app.py`, `scripts/prepare_app.py`) |
-| `infra/cloudflare/freightpilot-ops` | Redirect Worker configuration |
+| `infra/cloudflare/freightpilot` | Product-site legacy redirect Worker |
+| `infra/cloudflare/freightpilot-ops` | Operations-console legacy redirect Worker |
 | `scripts/` | Production migration, backup/restore, Neon restore drill, rotation, and funnel verification scripts |
-| `docs/` | Architecture notes, behavioral specifications (`docs/behaviors/`), ADRs (`docs/adr/`), design docs (`docs/design/`), release gates (`docs/release-gates.md`) |
+| `docs/` | Engineering docs plus historical/submission material under `docs/submissions/` |
 
 ---
 
@@ -53,7 +54,7 @@ This guide maps the repository structure, application entry points, modular boun
   Barrel re-export at `types/api.ts` backed by focused domain modules:
   `common.ts`, `logistics.ts`, `billing.ts`, `dispatch.ts`, `insights.ts`, `receipts.ts`, `activation.ts`, `fleet.ts`, plus `auth.ts`.
 - **Services & hooks**:
-  - API modules (`src/services/`): `api.ts`, `authApi.ts`, `authErrors.ts`, `activationApi.ts`, `billingApi.ts`, `dispatchApi.ts`, `driverProofQueue.ts`, `insightsApi.ts`, `logisticsApi.ts`, `receiptsApi.ts`, `routeHistoryDetail.ts`, `teamApi.ts`
+  - API modules (`src/services/`): `api.ts`, `authApi.ts`, `authErrors.ts`, `activationApi.ts`, `billingApi.ts`, `dispatchApi.ts`, `driverProofQueue.ts`, `fleetApi.ts`, `insightsApi.ts`, `logisticsApi.ts`, `providersApi.ts`, `receiptsApi.ts`, `routeHistoryDetail.ts`, `teamApi.ts`
   - Hooks (`src/hooks/`): `queries.ts`, `useLiveUpdates.ts`, `liveInvalidation.ts`
 - **Feature component directories (`src/components/`)**:
   - `ui/`: `Dialog.tsx`, `MetricTile.tsx`, `PageHeader.tsx`, `Panel.tsx`, `StatusBadge.tsx`

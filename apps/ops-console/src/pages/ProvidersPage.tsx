@@ -5,11 +5,11 @@ import { PageHeader } from '../components/ui/PageHeader';
 import { Panel } from '../components/ui/Panel';
 import { StatusBadge } from '../components/ui/StatusBadge';
 import {
-  listProviderKeys,
   createProviderKey,
-  testProviderKey,
+  listProviderKeys,
   revokeProviderKey,
-} from '../services/logisticsApi';
+  testProviderKey,
+} from '../services/providersApi';
 import type { ProviderKey } from '../types/api';
 import { useAuth } from '../context/AuthContext';
 import { apiErrorMessage } from '../services/authErrors';

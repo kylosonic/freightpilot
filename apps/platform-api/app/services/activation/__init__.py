@@ -8,7 +8,6 @@ from typing import Any
 _EXPORTS = {
     'ActivationStateRead': ('state', 'ActivationStateRead'),
     'FreeCapLockedError': ('freecap', 'FreeCapLockedError'),
-    'activation_banner_payload': ('banner', 'activation_banner_payload'),
     'activation_state_read': ('state', 'activation_state_read'),
     'assert_free_cap_writable': ('freecap', 'assert_free_cap_writable'),
     'dismiss_pitch': ('freecap', 'dismiss_pitch'),
@@ -20,7 +19,7 @@ _EXPORTS = {
     'seed_workspace': ('seeding', 'seed_workspace'),
     'supersede_sample_rows': ('seeding', 'supersede_sample_rows'),
 }
-_MODULES = {'banner', 'freecap', 'ingest', 'reset', 'seeding', 'state'}
+_MODULES = {'freecap', 'ingest', 'reset', 'seeding', 'state'}
 
 
 def __getattr__(name: str) -> Any:

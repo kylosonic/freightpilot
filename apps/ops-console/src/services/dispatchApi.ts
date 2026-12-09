@@ -4,7 +4,6 @@ import type {
   Customer,
   DeliveryOrder,
   DispatchRun,
-  Driver,
   DriverLink,
   DriverManifest,
   DispatchStop,
@@ -47,20 +46,6 @@ export async function createDeliveryOrder(payload: {
   notes?: string;
 }): Promise<DeliveryOrder> {
   const { data } = await api.post<DeliveryOrder>('/dispatch/orders', payload);
-  return data;
-}
-
-export async function listDrivers(): Promise<Driver[]> {
-  const { data } = await api.get<Driver[]>('/drivers');
-  return data;
-}
-
-export async function createDriver(payload: {
-  full_name: string;
-  phone: string;
-  vehicle_plate?: string;
-}): Promise<Driver> {
-  const { data } = await api.post<Driver>('/drivers', payload);
   return data;
 }
 

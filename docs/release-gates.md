@@ -20,7 +20,7 @@ The npm applications are installed independently from their per-application lock
 
 ## Local gate
 
-Run the commands in [README.md](../README.md#tests-and-checks) before pushing.
+Run the commands in [Local Development](development.md#verification) before pushing.
 
 ## Automatic deployment
 

@@ -19,7 +19,7 @@ import {
   listDriverShipments,
   listDrivers,
   settleCash,
-} from '../services/logisticsApi';
+} from '../services/fleetApi';
 import type { CashCollection, CashLedgerSummary, Driver, DriverShipment } from '../types/api';
 
 /**

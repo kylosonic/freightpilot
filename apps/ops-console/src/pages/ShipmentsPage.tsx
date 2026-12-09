@@ -5,7 +5,8 @@ import { MetricTile } from '../components/ui/MetricTile';
 import { PageHeader } from '../components/ui/PageHeader';
 import { Panel } from '../components/ui/Panel';
 import { StatusBadge } from '../components/ui/StatusBadge';
-import { createShipment, listDrivers, listShipments, updateShipmentStatus } from '../services/logisticsApi';
+import { listDrivers } from '../services/fleetApi';
+import { createShipment, listShipments, updateShipmentStatus } from '../services/logisticsApi';
 import type { Driver, Shipment, ShipmentStatus } from '../types/api';
 import { apiErrorMessage } from '../services/authErrors';
 

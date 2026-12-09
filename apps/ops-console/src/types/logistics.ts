@@ -57,7 +57,7 @@ export type RouteScheduleSummary = {
   status: string;
 };
 
-export type DispatchLiveRun = {
+type DispatchLiveRun = {
   id: string;
   route_name: string;
   plan_date: string;
@@ -100,13 +100,13 @@ export type RouteOptimizeResponse = {
   decision_explanation?: RouteDecisionExplanation | null;
 };
 
-export type RouteFactorShare = {
+type RouteFactorShare = {
   distance: number;
   time: number;
   cost: number;
 };
 
-export type RouteDecisionPoint = {
+type RouteDecisionPoint = {
   sequence: number;
   chosen_warehouse_code: string;
   chosen_weighted_cost: number;
@@ -118,7 +118,7 @@ export type RouteDecisionPoint = {
   reason: string;
 };
 
-export type RouteAlternativeSummary = {
+type RouteAlternativeSummary = {
   first_stop_warehouse_code: string;
   total_distance_km: number;
   estimated_duration_min: number;
@@ -216,7 +216,7 @@ export type Shipment = {
 
 export type AlertStatus = 'open' | 'acknowledged' | 'resolved';
 export type AlertSeverity = 'low' | 'medium' | 'high' | 'critical';
-export type AlertType = 'low_stock' | 'delayed_shipment' | 'planning_exception' | 'manual';
+type AlertType = 'low_stock' | 'delayed_shipment' | 'planning_exception' | 'manual';
 
 export type Alert = {
   id: string;
@@ -241,7 +241,7 @@ export type Alert = {
   payload?: { rerouting_plan?: JsonValue; [key: string]: JsonValue | undefined } | null;
 };
 
-export type ReplenishmentPlanStatus = 'pending_approval' | 'approved' | 'rejected';
+type ReplenishmentPlanStatus = 'pending_approval' | 'approved' | 'rejected';
 
 export type ReplenishmentPlan = {
   id: string;
