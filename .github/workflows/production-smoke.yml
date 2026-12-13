@@ -64,6 +64,30 @@ jobs:
             test "$allow_origin" = "$origin"
           done
 
+      - name: Login errors are returned as CORS-readable JSON
+        run: |
+          status="$(curl --silent --show-error \
+            --retry 3 --retry-delay 5 --max-time 30 \
+            --request POST \
+            --header 'Origin: https://freightpilot-ops.pages.dev' \
+            --header 'Content-Type: application/json' \
+            --data '{"identifier":"nobody@example.invalid","password":"invalid-password"}' \
+            --dump-header /tmp/freightpilot-login-headers.txt \
+            --output /tmp/freightpilot-login-body.json \
+            --write-out '%{http_code}' \
+            https://freightpilot-api.freightpilot.workers.dev/api/v1/auth/login)"
+          test "$status" = "401"
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          body = json.loads(Path('/tmp/freightpilot-login-body.json').read_text(encoding='utf-8'))
+          assert body == {'detail': 'Invalid credentials'}, body
+          PY
+          allow_origin="$(tr -d '\r' < /tmp/freightpilot-login-headers.txt | \
+            awk -F ': ' 'tolower($1) == "access-control-allow-origin" { print $2 }')"
+          test "$allow_origin" = "https://freightpilot-ops.pages.dev"
+
       - name: Dispatch fleet endpoint is published
         run: |
           curl --fail --silent --show-error --retry 3 --retry-delay 5 \

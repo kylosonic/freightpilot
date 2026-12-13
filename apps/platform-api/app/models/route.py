@@ -5,6 +5,7 @@ from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.db.base import Base
 from app.models.common import UUIDTimestampMixin
+from app.models.fleet_asset import FleetAsset  # noqa: F401 - registers the relationship target
 from uuid import UUID
 from app.db.custom_types import UUIDType
 
